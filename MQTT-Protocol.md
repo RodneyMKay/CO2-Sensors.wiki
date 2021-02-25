@@ -4,6 +4,18 @@
 All Sensors have an unique ID. With its help the sensors can be identified in the MQTT-tree.
 
 ## First setup
-The Pin definition can also be changed over MQTT.
+When the Arduino is first powered on, it will be in setup mode. In this mode it will send a temporary and random ID over 1000 to [server/registerID] which will be used while the first setup process.
+The Arduino will reboot after the server sends that it is finished. If some parameters are missing, the Arduino will let the server know and start the first setup again.
+The needed Parameters are:
+1. sensorID
+2. which sensors are present
+3. pinouts for the chosen sensors
+4. interval of data transmission
 
-## Post setup setting options
+### Setup parameters
+
+#### node/[tempID]/setID
+The server has to send a unique ID (This can happen automatically).
+
+#### node/[tempID]/[CCS811 / BME680 / MH-z19]/activate
+Tells the Arduino which Sensors it is connectet to
