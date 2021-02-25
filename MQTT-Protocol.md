@@ -12,23 +12,23 @@ The needed Parameters are:
 3. pinouts for the chosen sensors
 4. interval of data transmission
 
-### Setup parameters
-#### setup/[tempID]/setID {int}
+## Setup parameters
+### setup/[tempID]/setID {int}
 
 The server has to send a unique ID (This can happen automatically).
 
 
-#### setup/[tempID]/[CCS811 / BME680 / MH-z19]/activate {boolean}
+### setup/[tempID]/[CCS811 / BME680 / MH-z19]/activate {boolean}
 
 Tells the Arduino which Sensors it is connected to.
 
 
-#### setup/[tempID]/reset {boolean}
+### setup/[tempID]/reset {boolean}
 
 Will reset all sent parameters.
 
 
-#### setup/[tempID]/done {boolean}
+### setup/[tempID]/done {boolean}
 
 The Arduino will reboot and start normal operation if true is sent.
 
