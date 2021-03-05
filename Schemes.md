@@ -5,10 +5,10 @@ Represents one person with access to the webiterface.
 
 Field | Type | Description
 --- | --- | ---
-id | int | Numeric unique identifier for the user
-username | string | Username of the user used for the login
-password | string | Password of the user  
-permissions | int | Bitmask with different permissions, explained [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#permissions)
+id | INT | Numeric unique identifier for the user
+username | STRING | Username of the user used for the login
+password | STRING | Password of the user  
+permissions | INT | Bitmask with different permissions, explained [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#permissions)
 
 **Note:** For security reasons, the server never returns the password.
 
@@ -17,19 +17,19 @@ Represents one arduino microcontroller.
 
 Field | Type | Description
 --- | --- | ---
-id | int | Numeric unique identifier for the client
-mqttId | int | Identifier, which is used to transmit the data through the mqtt channel
-name | string | Name of the sensor in the webinterface (usually the physical location of the sensor, like "A205" or "A205 (front)")
+id | INT | Numeric unique identifier for the client
+mqttId | INT | Identifier, which is used to transmit the data through the mqtt channel
+name | STRING | Name of the sensor in the webinterface (usually the physical location of the sensor, like "A205" or "A205 (front)")
 
 ## Sensor
 Represents a value producing sensor. Note that one physical device, like a BME280 can have multiple sensors integrated into it, measuring in different things, like humidity, temperature, etc.
 
 Field | Type | Description
 --- | --- | ---
-id | int | Numeric unique identifier for the sensor
-clientId | int | Id of the client this sensor is attached to
-sensorType | int | Type of sensor this is, can be one of the values specified [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#sensor-types)
-valueType | int | Type of value recorded by this sensor, can be one of the values specified [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#value-types)
+id | INT | Numeric unique identifier for the sensor
+clientId | INT | Id of the client this sensor is attached to
+sensorType | INT | Type of sensor this is, can be one of the values specified [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#sensor-types)
+valueType | INT | Type of value recorded by this sensor, can be one of the values specified [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#value-types)
 
 # Values
 
