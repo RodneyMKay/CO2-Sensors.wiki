@@ -1,8 +1,6 @@
-# Schemes
+# Objects
 
-## Objects
-
-### User
+## User
 Represents one person with access to the webiterface.
 
 Field | Type | Description
@@ -14,7 +12,7 @@ permissions | int | Bitmask with different permissions, explained [here](https:/
 
 **Note:** For security reasons, the server never returns the password.
 
-### Client
+## Client
 Represents one arduino microcontroller.
 
 Field | Type | Description
@@ -23,7 +21,7 @@ id | int | Numeric unique identifier for the client
 mqttId | int | Identifier, which is used to transmit the data through the mqtt channel
 name | string | Name of the sensor in the webinterface (usually the physical location of the sensor, like "A205" or "A205 (front)")
 
-### Sensor
+## Sensor
 Represents a value producing sensor. Note that one physical device, like a BME280 can have multiple sensors integrated into it, measuring in different things, like humidity, temperature, etc.
 
 Field | Type | Description
@@ -33,14 +31,14 @@ clientId | int | Id of the client this sensor is attached to
 sensorType | int | Type of sensor this is, can be one of the values specified [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#sensor-types)
 unit | int | Unit of the recorded values, can be one of the values specified [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#unit)
 
-## Values
+# Values
 
-### Permissions
+## Permissions
 Permissions are represented as an integer value, with the different bits in the permissions, indicating which values are detailed.
 
 **TODO**
 
-### Sensor Types
+## Sensor Types
 The currently supported sensor types and their ids are:
 
 Id | Sensor
@@ -49,7 +47,7 @@ Id | Sensor
 2 | BME280
 3 | BME680
 
-### Unit
+## Unit
 The currently supported units are:
 
 Id | Unit
