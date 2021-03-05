@@ -65,9 +65,20 @@ GET /api/v1/clients/:clientId/sensors/
 ```
 Returns a list of ``ClientSensor`` objects.
 
+```
+POST /api/v1/sensors/
+```
 
 ```
-GET /api/v1/clients/:clientId/sensors/
+GET /api/v1/sensors/:sensorId/
+```
+
+```
+PUT /api/v1/sensors/:sensorId/
+```
+
+```
+DELETE /api/v1/sensors/:sensorId/
 ```
 
 ## Data
