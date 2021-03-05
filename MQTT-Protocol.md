@@ -12,10 +12,6 @@ The needed Parameters are:
 3. pinouts for the chosen sensors
 4. interval of data transmission
 
-
-## Setup parameters (Arduino endpoints)
-
-
 ## Setup parameters (Arduino endpoints)
 | Who listens | MQTT adress | data type | Description |
 |-------------|-------------|-----------|-------------|
