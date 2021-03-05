@@ -48,12 +48,12 @@ Id | Sensor
 3 | BME680
 4 | MH-z19
 
-## Units
-The currently supported units are:
+## Value types
+The currently supported value types are:
 
-Id | Unit
---- | ---
-1 | ppm
+Id | Name | Unit | Description
+--- | --- | --- | ---
+1 | ppm | ppm | Parts per million
 2 | TVOC
 3 | iaq
 4 | temp
