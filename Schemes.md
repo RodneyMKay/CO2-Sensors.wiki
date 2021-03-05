@@ -36,7 +36,10 @@ valueType | INT | Type of value recorded by this sensor, can be one of the value
 ## Permissions
 Permissions are represented as an integer value, with the different bits in the permissions, indicating which values are detailed.
 
-**TODO**
+Bitmask | Name
+--- | ---
+0x01 | Manage clients
+0x02 | Manage sensors
 
 ## Sensor Types
 The currently supported sensor types and their ids are:
