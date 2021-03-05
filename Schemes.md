@@ -29,7 +29,7 @@ Field | Type | Description
 id | int | Numeric unique identifier for the sensor
 clientId | int | Id of the client this sensor is attached to
 sensorType | int | Type of sensor this is, can be one of the values specified [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#sensor-types)
-unit | int | Unit of the recorded values, can be one of the values specified [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#units)
+valueType | int | Type of value recorded by this sensor, can be one of the values specified [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#value-types)
 
 # Values
 
