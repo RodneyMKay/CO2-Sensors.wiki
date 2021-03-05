@@ -1,6 +1,6 @@
-## Endpoints
+# Endpoints
 
-### Auth
+## Auth
 
 Authentication for this library is handled through session cookies.
 The session cookie will be automatically set on the client through http response headers when connecting to the login endpoint.
@@ -24,7 +24,7 @@ POST /api/v1/auth/logout/
 Logs out the user that is currently logged in. 
 If no user is logged in, a ``401`` error is sent back.
 
-### Clients
+## Clients
 
 ```
 GET /api/v1/clients/
@@ -58,6 +58,8 @@ DELETE /api/v1/clients/:clientId/
 Deletes the client with the specified client id.
 Returns the deleted ``Client`` object, if the operation is successful.
 
+## Sensors
+
 ```
 GET /api/v1/clients/:clientId/sensors/
 ```
@@ -68,7 +70,7 @@ Returns a list of ``ClientSensor`` objects.
 GET /api/v1/clients/:clientId/sensors/
 ```
 
-### Data
+## Data
 
 ```
 GET /api/v1/data/:csid/
@@ -84,7 +86,7 @@ from | date | First point in time of the returned data
 to | date | Last point in time of the returned data
 increment | date | Minimal distance between two datapoints
 
-## Error handling
+# Error handling
 
 If an operation fails, the api will return an appropriate html status code and a json object detailing that what went wrong.
 This json object will look like the following example:
