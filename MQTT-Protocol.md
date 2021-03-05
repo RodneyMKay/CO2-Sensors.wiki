@@ -20,22 +20,33 @@ The needed Parameters are:
 |**setup/[tempID]/reset** | boolean | Will reset all sent parameters.|
 |**setup/[tempID]/done** | boolean | The Arduino will reboot and start normal operation if true is sent.|
 
-## Sensor pinouts
+## Sensor MQTT endpoints
+[units](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#units)
+[sensorTypes](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#sensor-types)
+
+All sensors follow the structure `nodes/[mqttID]/[sensorId]/[unit]` 
 ### CCS811
-| MQTT adress | data type | Description |
-|-------------|-----------|-------------|
-|**nodes/[mqttID]/CCS811/TVOC** | INT | Air quality index|
-|**nodes/[mqttID]/CCS811/eCO2** | ppm | calculated CO2 based on TVOC in ppm
+| MQTT adress | data type | unit | Description |
+|-------------|-----------|------|-------------|
+|**nodes/[mqttID]/1/1** | INT | ppm | calculated CO2 based on TVOC in ppm|
+|**nodes/[mqttID]/1/2** | INT | none | air quality index |
+
 
 ### BME280
-| MQTT adress | data type | Description |
-|-------------|-----------|-------------|
-|**nodes/[mqttID]/bme680/**
+| MQTT adress | data type | unit | Description |
+|-------------|-----------|------|-------------|
+|**nodes/[mqttID]/2/4** | FLOAT | °C | temperature |
+|**nodes/[mqttID]/2/5** | FLOAT | % | humidity |
+|**nodes/[mqttID]/2/5** | FLOAT | hPa | air pressure |
+
 
 ### BME680
-| MQTT adress | data type | Description |
-|-------------|-----------|-------------|
+| MQTT adress | data type | unit | Description |
+|-------------|-----------|------|-------------|
+|**nodes/[mqttID]/3/4** | FLOAT | °C | temperature |
+|**nodes/[mqttID]/3/5** | FLOAT | % | humidity |
+|**nodes/[mqttID]/3/5** | FLOAT | hPa | air pressure |
 
 ### MH-z19
-| MQTT adress | data type | Description |
-|-------------|-----------|-------------|
+| MQTT adress | data type | unit | Description |
+|-------------|-----------|------|-------------|
