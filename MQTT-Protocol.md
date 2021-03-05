@@ -16,7 +16,7 @@ The needed Parameters are:
 | MQTT adress | data type | Description |
 |-------------|-----------|-------------|
 |**setup/[tempID]/setMqttID** | int | The server has to send a unique ID (This can happen automatically).|
-|**setup/[tempID]/activate** | int | Sends the Arduino the SensorIDs to which it's connected to.|
+|**setup/[tempID]/activate** | int | Sends the Arduino the [SensorIDs](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#sensor-types) to which it's connected to.|
 |**setup/[tempID]/reset** | boolean | Will reset all sent parameters.|
 |**setup/[tempID]/done** | boolean | The Arduino will reboot and start normal operation if true is sent.|
 
