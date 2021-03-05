@@ -1,3 +1,27 @@
+# General
+
+In general all requests made to the api should be made using json. 
+The api will also return the results in a json format. 
+Currently the api also supports urlencoded requests though.
+Current api version is ``v1``.
+This version is included in every request url to ensure that when api changes happen, users actually have to update and encorperate the changes and don't run into issues. 
+Support for old api versions might also be supported through this in future versions.
+
+Information on the objects used by this database can be found [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes).
+
+# Error handling
+
+If an operation fails, the api will return an appropriate html status code and a json object detailing that what went wrong.
+This json object will look like the following example:
+```JSON
+{
+  "error": {
+    "status": 401,
+    "message": "You must be logged in to access this resource!"
+  }
+}
+```
+
 # Endpoints
 
 ## Auth
@@ -96,16 +120,3 @@ Name | Type | Description
 from | date | First point in time of the returned data
 to | date | Last point in time of the returned data
 increment | date | Minimal distance between two datapoints
-
-# Error handling
-
-If an operation fails, the api will return an appropriate html status code and a json object detailing that what went wrong.
-This json object will look like the following example:
-```JSON
-{
-  "error": {
-    "status": 401,
-    "message": "You must be logged in to access this resource!"
-  }
-}
-```
