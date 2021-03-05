@@ -54,9 +54,9 @@ The currently supported value types are:
 Id | Name | Unit | Description
 --- | --- | --- | ---
 1 | ppm | ppm | Parts per million
-2 | TVOC
-3 | iaq
-4 | temp
-5 | hum
-6 | pressure
-7 | gas
+2 | TVOC | none | **T**otal **V**olatile **O**rganic **C**ompounds (or air quality)
+3 | iaq | none | **I**ndoor **A**ir **Q**uality
+4 | temp | °C | a temperature
+5 | hum | % | air humidity
+6 | pressure | hPa | current airpressure (aka mBar)
+7 | gas | none | actually it's Ω but ¯\_(ツ)_/¯
