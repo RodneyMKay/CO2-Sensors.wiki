@@ -84,7 +84,7 @@ DELETE /api/v1/sensors/:sensorId/
 ## Data
 
 ```
-GET /api/v1/data/:csid/
+GET /api/v1/sensors/:sensorId/data/
 ```
 
 Gets the data for the specified
