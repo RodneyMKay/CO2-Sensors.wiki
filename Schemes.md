@@ -46,13 +46,14 @@ Id | Sensor
 1 | CCS811
 2 | BME280
 3 | BME680
+4 | MH-z19
 
 ## Units
 The currently supported units are:
 
 Id | Unit
 --- | ---
-1 | eCO2ppm
+1 | ppm
 2 | TVOC
 3 | iaq
 4 | temp
