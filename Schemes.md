@@ -10,7 +10,7 @@ Field | Type | Description
 id | int | Numeric unique identifier for the user
 username | string | Username of the user used for the login
 password | string | Password of the user  
-permissions | int | Bitmask with different permissions, explained here
+permissions | int | Bitmask with different permissions, explained [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#permissions)
 
 **Note:** For security reasons, the server never returns the password.
 
@@ -30,8 +30,8 @@ Field | Type | Description
 --- | --- | ---
 id | int | Numeric unique identifier for the sensor
 clientId | int | Id of the client this sensor is attached to
-sensorType | int | Type of sensor this is, can be one of the values specified [here](.#sensor-types)
-unit | int | Unit of the recorded values, can be one of the values specified here
+sensorType | int | Type of sensor this is, can be one of the values specified [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#sensor-types)
+unit | int | Unit of the recorded values, can be one of the values specified [here](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#unit)
 
 ## Values
 
