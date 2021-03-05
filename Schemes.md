@@ -47,7 +47,7 @@ Id | Sensor
 2 | BME280
 3 | BME680
 
-## Unit
+## Units
 The currently supported units are:
 
 Id | Unit
