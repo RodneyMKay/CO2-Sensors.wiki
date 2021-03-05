@@ -1,0 +1,63 @@
+# Schemes
+
+## Objects
+
+### User
+Represents one person with access to the webiterface.
+
+Field | Type | Description
+--- | --- | ---
+id | int | Numeric unique identifier for the user
+username | string | Username of the user used for the login
+password | string | Password of the user  
+permissions | int | Bitmask with different permissions, explained here
+
+**Note:** For security reasons, the server never returns the password.
+
+### Client
+Represents one arduino microcontroller.
+
+Field | Type | Description
+--- | --- | ---
+id | int | Numeric unique identifier for the client
+mqttId | int | Identifier, which is used to transmit the data through the mqtt channel
+name | string | Name of the sensor in the webinterface (usually the physical location of the sensor, like "A205" or "A205 (front)")
+
+### Sensor
+Represents a value producing sensor. Note that one physical device, like a BME280 can have multiple sensors integrated into it, measuring in different things, like humidity, temperature, etc.
+
+Field | Type | Description
+--- | --- | ---
+id | int | Numeric unique identifier for the sensor
+clientId | int | Id of the client this sensor is attached to
+sensorType | int | Type of sensor this is, can be one of the values specified here
+unit | int | Unit of the recorded values, can be one of the values specified here
+
+## Values
+
+### Permissions
+Permissions are represented as an integer value, with the different bits in the permissions, indicating which values are detailed.
+
+**TODO**
+
+### Sensor Types
+The currently supported sensor types and their ids are:
+
+Id | Sensor
+--- | ---
+1 | CCS811
+2 | BME280
+3 | BME680
+
+### Unit
+The currently supported units are:
+
+Id | Unit
+--- | ---
+1 | eCO2ppm
+2 | TVOC
+3 | iaq
+4 | temp
+5 | hum
+6 | pressure
+7 | gas
