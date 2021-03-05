@@ -2,4 +2,5 @@
 
 ## Overview
 
-1. [MQTT Protocol](https://github.com/RodneyMKay/CO2-Sensors/wiki/MQTT-Protocol)
+1. [Data Schemes](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes)
+2. [MQTT Protocol](https://github.com/RodneyMKay/CO2-Sensors/wiki/MQTT-Protocol)
