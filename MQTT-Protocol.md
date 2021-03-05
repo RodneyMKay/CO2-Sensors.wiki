@@ -20,10 +20,10 @@ The needed Parameters are:
 | Who listens | MQTT adress | data type | Description |
 |-------------|-------------|-----------|-------------|
 | Server | **server/[registerId]** | INT | random ID (over 1000) |
-| Arduino |**setup/[tempId]/setMqttID** | int | The server has to send a unique Id (This can happen automatically).|
-| Arduino |**setup/[tempId]/activate** | int | Sends the Arduino the [Sensortype IDs](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#sensor-types) one after the other to which it's connected to.|
-| Arduino |**setup/[tempId]/reset** | boolean | Will reset all sent parameters.|
-| Arduino |**setup/[tempId]/done** | boolean | The Arduino will reboot and start normal operation if true is sent.|
+| Arduino |**setup/[tempId]/setMqttID** | INT | The server has to send a unique Id (This can happen automatically).|
+| Arduino |**setup/[tempId]/activate** | INT | Sends the Arduino the [Sensortype IDs](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#sensor-types) one after the other to which it's connected to.|
+| Arduino |**setup/[tempId]/reset** | BOOLEAN | Will reset all sent parameters.|
+| Arduino |**setup/[tempId]/done** | BOOLEAN | The Arduino will reboot and start normal operation if true is sent.|
 
 ## Sensor MQTT endpoints
 [value Types](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#units)
