@@ -29,7 +29,7 @@ The needed Parameters are:
 [value Types](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#units)
 [sensor Types](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#sensor-types)
 
-All sensors follow the structure `nodes/[mqttID]/[sensorId]/[valueType]` 
+All sensors follow the structure `nodes/[mqttID]/[sensorType]/[valueType]` 
 ### CCS811
 | MQTT adress | data type | unit | Description |
 |-------------|-----------|------|-------------|
