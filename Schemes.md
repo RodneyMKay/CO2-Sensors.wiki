@@ -59,4 +59,4 @@ Id | Name | Unit | Description
 4 | temp | °C | a temperature
 5 | hum | % | air humidity
 6 | pressure | hPa | current airpressure (aka mBar)
-7 | gas | none | actually it's Ω but ¯\_(ツ)_/¯
+7 | gas | none | actually it's Ω but ¯\\_(ツ)_/¯
