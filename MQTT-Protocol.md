@@ -7,7 +7,7 @@ All Sensors have an unique ID. With its help the sensors can be identified in th
 When the Arduino is powered on for the first time, it will be in setup mode. In this mode it will send a temporary and random ID (over 1000) to the Server which will be used in the setup process.
 The Arduino will reboot after the server sends, that it is finished. If some parameters are missing, the Arduino will let the server know and start the first setup again.
 The needed Parameters are:
-1. mqttID
+1. mqttId
 2. which sensors are present
 3. pinouts for the chosen sensors
 4. interval of data transmission
