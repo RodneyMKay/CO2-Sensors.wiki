@@ -54,3 +54,9 @@ All sensors follow the structure `nodes/[mqttID]/[sensorType]/[valueType]`
 | MQTT adress | data type | unit | Description |
 |-------------|-----------|------|-------------|
 |**nodes/[mqttId]/4/1** | INT | ppm | 'real' CO₂ |
+
+### Setup status codes
+
+| Code | Description |
+|------|-------------|
+| 0 | invalid HMAC |
