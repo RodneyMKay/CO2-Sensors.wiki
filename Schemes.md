@@ -40,6 +40,8 @@ Bitmask | Name
 --- | ---
 0x01 | Manage clients
 0x02 | Manage sensors
+0x04 | Manage users
+0x08 | Global settings
 
 ## Sensor Types
 The currently supported sensor types and their ids are:
