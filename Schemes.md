@@ -58,10 +58,11 @@ The currently supported value types are:
 
 Id | Name | Unit | Description
 --- | --- | --- | ---
-1 | ppm | ppm | Parts per million
+1 | eCO2 | ppm | **e**stimated CO2
 2 | TVOC | none | **T**otal **V**olatile **O**rganic **C**ompounds (or air quality)
 3 | iaq | none | **I**ndoor **A**ir **Q**uality
 4 | temp | °C | a temperature
 5 | hum | % | air humidity
 6 | pressure | hPa | current airpressure (aka mBar)
 7 | gas | none | actually it's Ω but ¯\\_(ツ)_/¯
+8 | CO2 | ppm | 'real' CO2
