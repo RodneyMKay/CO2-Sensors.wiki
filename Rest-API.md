@@ -125,7 +125,7 @@ GET /api/v1/sensors/:sensorId/data/
 Gets the data for the specified period of time.
 Returns the data as an array of objects.
 Each object represents a datapoint and has the following strucutre: ``{"time":<timestamp>,"value":<value>}``.
-Timestamp is a unix timestamp including milliseconds and value is a floating point number indicating the value of the sensor at that time.
+Here, ``<timestamp>`` is a unix timestamp including milliseconds and ``<value>`` is a floating point number indicating the value of the sensor at that time.
 
 #### Query string parameters
 
