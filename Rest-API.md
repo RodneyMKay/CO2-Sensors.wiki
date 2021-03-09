@@ -128,5 +128,5 @@ Gets the data for the specified period of time.
 
 Name | Type | Description
 --- | --- | ---
-from | LONG | Unix timestamp, representing the minimum time of a returned datapoint
-to | LONG | Unix timestamp, representing the maximum time of a returned datapoint
+from | LONG | Unix timestamp with milliseconds, representing the minimum time of a returned datapoint
+to | LONG | Unix timestamp with milliseconds, representing the maximum time of a returned datapoint
