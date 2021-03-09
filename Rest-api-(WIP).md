@@ -61,7 +61,8 @@ POST /api/v1/clients/
 Adds a new client object. 
 The request body should be a ``Client`` object. 
 The ``id`` of the specified object will be ignored if it's specified.
-Returns the new ``Client`` object, if the operation is successful.
+Returns the an object with a success message and the newly created id, if the operation is successful.
+Example: ``{"status":"OK","id":1}``
 
 ```
 GET /api/v1/clients/:clientId/
@@ -72,15 +73,14 @@ Returns the ``Client`` object with the specified client id.
 PUT /api/v1/clients/:clientId/
 ```
 Changes the ``Client`` object with the specified client id.
-Request body should be an object containing new properties for the ``Client``.
-The ``id`` cannot be changed.
-Returns the new ``Client`` object, if the operation is successful.
+Request body should be an object containing all properties for the ``Client`` except ``id`` since that cannot be changed.
+Returns ``{"status":"OK"}`` if the action is successfully performed.
 
 ```
 DELETE /api/v1/clients/:clientId/
 ```
-Deletes the client with the specified client id.
-Returns the deleted ``Client`` object, if the operation is successful.
+Deletes the client with the specified client identified by its ``id``.
+Returns ``{"status":"OK"}`` if the action is successfully performed.
 
 ## Sensors
 
@@ -92,31 +92,41 @@ Returns a list of ``ClientSensor`` objects.
 ```
 POST /api/v1/sensors/
 ```
+Adds a new sensor object. 
+The request body should be a ``Sensor`` object. 
+The ``id`` of the specified object will be ignored if it's specified.
+Returns the an object with a success message and the newly created id, if the operation is successful.
+Example: ``{"status":"OK","id":1}``
 
 ```
 GET /api/v1/sensors/:sensorId/
 ```
+Request body should be an object containing all properties for the ``Client`` except ``id`` since that cannot be changed.
+Returns the ``Sensor`` object with the specified sensor id.
 
 ```
 PUT /api/v1/sensors/:sensorId/
 ```
+Changes the ``Sensor`` object with the specified sensor id.
+Request body should be an object containing all properties for the ``Sensor`` except ``id`` since that cannot be changed.
+Returns ``{"status":"OK"}`` if the action is successfully performed.
 
 ```
 DELETE /api/v1/sensors/:sensorId/
 ```
+Deletes the sensor with the specified client identified by its ``id``.
+Returns ``{"status":"OK"}`` if the action is successfully performed.
 
 ## Data
 
 ```
 GET /api/v1/sensors/:sensorId/data/
 ```
-
-Gets the data for the specified
+Gets the data for the specified period of time.
 
 #### Query string parameters
 
 Name | Type | Description
 --- | --- | ---
-from | LONG | First point in time of the returned data
-to | LONG | Last point in time of the returned data
-increment | LONG | Minimal distance between two datapoints
+from | LONG | Unix timestamp, representing the minimum time of a returned datapoint
+to | LONG | Unix timestamp, representing the maximum time of a returned datapoint
