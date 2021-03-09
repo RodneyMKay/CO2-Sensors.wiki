@@ -117,6 +117,6 @@ Gets the data for the specified
 
 Name | Type | Description
 --- | --- | ---
-from | date | First point in time of the returned data
-to | date | Last point in time of the returned data
-increment | date | Minimal distance between two datapoints
+from | LONG | First point in time of the returned data
+to | LONG | Last point in time of the returned data
+increment | LONG | Minimal distance between two datapoints
