@@ -27,7 +27,7 @@ The needed Parameters are:
 | Who listens | MQTT address | Description |
 |-------------|--------------|-------------|
 | Arduino | **setup/[tempId]/set/LEDs/GOOD** | LED pin |
-| Arduino | **setup/[tempId]/set/LEDs/Warning** | LED pin |
+| Arduino | **setup/[tempId]/set/LEDs/WARNING** | LED pin |
 | Arduino | **setup/[tempId]/set/LEDs/BAD** | LED pin |
 
 ### CCS811
