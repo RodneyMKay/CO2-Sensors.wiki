@@ -13,7 +13,7 @@ The needed Parameters are:
 4. interval of data transmission
 
 ## Setup parameters
-| Who listens | MQTT adress | data type | Description |
+| Who listens | MQTT address | data type | Description |
 |-------------|-------------|-----------|-------------|
 | Server | **server/[registerId]** | INT | random ID (over 1000) |
 | Server | **setup/[tempId]/setupStatus** | INT | will publish if an error occurred, can be triggered by /setup/[tempId]/getStatus |
@@ -23,9 +23,37 @@ The needed Parameters are:
 | Arduino |**setup/[tempId]/reset** | BOOLEAN | Will reset all sent parameters.|
 | Arduino |**setup/[tempId]/done** | BOOLEAN | The Arduino will reboot and start normal operation if true is sent.|
 
+### LEDs
+| Who listens | MQTT address | Description |
+|-------------|--------------|-------------|
+| Arduino | **setup/[tempId]/set/LEDs/GOOD** | LED pin |
+| Arduino | **setup/[tempId]/set/LEDs/Warning** | LED pin |
+| Arduino | **setup/[tempId]/set/LEDs/BAD** | LED pin |
+
+### CCS811
+| Who listens | MQTT address | Description |
+|-------------|--------------|-------------|
+| Arduino | **setup/[tempId]/set/CCS811/CCSWake** | CCSWake pin |
+
+### BME280
+| Who listens | MQTT address | Description |
+|-------------|--------------|-------------|
+| Arduino | **setup/[tempId]/set/BME280/i2CAddr** | i2C Address |
+
+### BME680
+| Who listens | MQTT address | Description |
+|-------------|--------------|-------------|
+| Arduino | **setup/[tempId]/set/BME680/i2CAddr** | i2C Address |
+
+### MH-z19
+| Who listens | MQTT address | Description |
+|-------------|--------------|-------------|
+| Arduino | **setup/[tempId]/set/MH-z19/SoftwareRX** | Rx Pin |
+| Arduino | **setup/[tempId]/set/MH-z19/SoftwareTX** | Tx Pin |
+
 ## Sensor MQTT endpoints
-[value Types](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#units)
 [sensor Types](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#sensor-types)
+[value Types](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#units)
 
 All sensors follow the structure `nodes/[mqttID]/[sensorType]/[valueType]` 
 ### CCS811
