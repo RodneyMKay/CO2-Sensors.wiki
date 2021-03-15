@@ -19,7 +19,7 @@ The needed Parameters are:
 | Server | **setup/[tempId]/setupStatus** | INT | will publish if an error occurred, can be triggered by /setup/[tempId]/getStatus |
 | Arduino |**setup/[tempId]/setMQTTId** | INT | The server has to send a unique Id (This can happen automatically).|
 | Arduino |**setup/[tempId]/activate** | INT | Sends the Arduino the [Sensortype IDs](https://github.com/RodneyMKay/CO2-Sensors/wiki/Schemes#sensor-types) one after the other to which it's connected to.|
-| Arduino | **/setup/[tempId]/getStatus** | VOID | will send its setupStatusCode to setup/[tempId]/setupStatus |
+| Arduino | **setup/[tempId]/getStatus** | VOID | will send its setupStatusCode to setup/[tempId]/setupStatus |
 | Arduino |**setup/[tempId]/reset** | BOOLEAN | Will reset all sent parameters.|
 | Arduino |**setup/[tempId]/done** | BOOLEAN | The Arduino will reboot and start normal operation if true is sent.|
 
